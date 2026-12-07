@@ -16,6 +16,10 @@ noinst_PROGRAMS = \
 	chat/chat_server \
 	deferred/deferred_1 \
 	deferred/deferred_2 \
+	eager/eager_1 \
+	eager/eager_2 \
+	eager/eager_3 \
+	eager/eager_4 \
 	echo/async_tcp_echo_server \
 	echo/async_udp_echo_server \
 	echo/blocking_tcp_echo_client \
@@ -74,6 +78,7 @@ noinst_PROGRAMS = \
 	tutorial/timer3/timer \
 	tutorial/timer4/timer \
 	tutorial/timer5/timer \
+	tutorial/timer6/timer \
 	tutorial/daytime1/client \
 	tutorial/daytime2/server \
 	tutorial/daytime3/server \
@@ -168,6 +173,10 @@ chat_chat_client_SOURCES = chat/chat_client.cpp
 chat_chat_server_SOURCES = chat/chat_server.cpp
 deferred_deferred_1_SOURCES = deferred/deferred_1.cpp
 deferred_deferred_2_SOURCES = deferred/deferred_2.cpp
+eager_eager_1_SOURCES = eager/eager_1.cpp
+eager_eager_2_SOURCES = eager/eager_2.cpp
+eager_eager_3_SOURCES = eager/eager_3.cpp
+eager_eager_4_SOURCES = eager/eager_4.cpp
 echo_async_tcp_echo_server_SOURCES = echo/async_tcp_echo_server.cpp
 echo_async_udp_echo_server_SOURCES = echo/async_udp_echo_server.cpp
 echo_blocking_tcp_echo_client_SOURCES = echo/blocking_tcp_echo_client.cpp
@@ -257,6 +266,7 @@ tutorial_timer2_timer_SOURCES = tutorial/timer2/timer.cpp
 tutorial_timer3_timer_SOURCES = tutorial/timer3/timer.cpp
 tutorial_timer4_timer_SOURCES = tutorial/timer4/timer.cpp
 tutorial_timer5_timer_SOURCES = tutorial/timer5/timer.cpp
+tutorial_timer6_timer_SOURCES = tutorial/timer6/timer.cpp
 tutorial_daytime1_client_SOURCES = tutorial/daytime1/client.cpp
 tutorial_daytime2_server_SOURCES = tutorial/daytime2/server.cpp
 tutorial_daytime3_server_SOURCES = tutorial/daytime3/server.cpp

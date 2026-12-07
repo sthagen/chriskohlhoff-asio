@@ -19,6 +19,8 @@ associated_immediate_executor
 associator
 async_result
 awaitable
+basic_channel
+basic_concurrent_channel
 basic_datagram_socket
 basic_deadline_timer
 basic_file
@@ -50,11 +52,14 @@ cancel_at
 cancellation_signal
 cancellation_state
 cancellation_type
+channel
+channel_traits
 co_composed
 co_spawn
 completion_condition
 compose
 composed
+concurrent_channel
 config
 connect
 connect_pipe
@@ -66,6 +71,7 @@ deferred
 detached
 dispatch
 disposition
+eager
 error
 error_handler
 execution_context
@@ -82,8 +88,10 @@ io_context
 io_context_strand
 io_service
 is_read_buffered
+is_shallow_mutable_sequence
 is_write_buffered
 packaged_task
+piping
 placeholders
 post
 prepend
@@ -114,6 +122,7 @@ this_coro
 thread
 thread_pool
 time_traits
+trampoline
 use_awaitable
 use_future
 uses_executor
